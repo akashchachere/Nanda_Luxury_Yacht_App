@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "130366327037",
+    "project_id": "nanda-rental-free-p-w2237v",
+    "storage_bucket": "nanda-rental-free-p-w2237v.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130366327037:android:4fbfa35a0b5cee20041694",
+        "android_client_info": {
+          "package_name": "com.mycompany.nandaluxuryyachts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDx5YunDM_rTfPy7_piRMVgXeI1jFDSg-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
